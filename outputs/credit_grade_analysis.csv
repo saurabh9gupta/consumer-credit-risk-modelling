@@ -1,0 +1,15 @@
+sample,grade,loans,defaults,default_rate,average_interest_rate,average_fico
+Training,A,10085,602,5.97,7.34,753.9
+Training,B,12035,1433,11.91,11.02,722.5
+Training,C,8111,1356,16.72,13.55,700.6
+Training,D,5325,1130,21.22,15.72,687.8
+Training,E,2858,725,25.37,17.72,684.3
+Training,F,1054,323,30.65,19.75,676.6
+Training,G,318,101,31.76,21.4,670.6
+Validation,A,10901,789,7.24,7.61,744.7
+Validation,B,18507,2400,12.97,12.15,704.4
+Validation,C,11875,2185,18.4,15.27,687.9
+Validation,D,7323,1719,23.47,18.42,680.4
+Validation,E,3185,978,30.71,21.06,681.7
+Validation,F,1315,465,35.36,23.09,673.8
+Validation,G,261,108,41.38,24.5,668.5
